@@ -53,12 +53,17 @@ Fall 2026
 
 | Folder | Description |
 |---|---|
-| data/ | Original and processed datasets |
-| docs/ | Project documentation and data sources |
+| data/raw/ | Original NEISS dataset |
+| data/external/ | Additional datasets and NEISS codes |
+| data/processed/ | Cleaned datasets |
+| docs/sources/ | Data sources documentation |
+| docs/references/ | Tools and technical references |
 | ingestion/ | Data ingestion and cleaning |
 | eda/ | Exploratory data analysis, visualizations, and interpretations |
 | models/ | Predictive modeling, evaluation, and documentation |
-| reports/ | Final project report |
+| reports/plan/ | Project plan |
+| reports/interim/ | Progress report slides |
+| reports/final/ | Final report and final presentation |
 
 ## Tools and Technologies
 
